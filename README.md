@@ -1,9 +1,21 @@
 # WinNder's Notes
 ### мои конспекты которые я буду писать изучая DevOps
-#### sadfasdf
 
-```
-sudo ssh 123@123.123.123
-```
 
-*123* **123** 
+|123  | 123|
+|:-----|----:|
+|123  |123 |
+|123  |123 |
+|123  |123 |
+
+>### 213
+>```
+>213
+>```
+>rqwe23esdasd
+> - 123
+>   - 123
+
+- [x] Write the press release
+- [ ] Update the website
+- [ ] Contact the media
